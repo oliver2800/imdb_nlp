@@ -1,6 +1,4 @@
-"""
-lstm_model.py
-Deep learning approach: tokenize + pad sequences, then train a Bidirectional LSTM.
+"""Deep learning approach: tokenize + pad sequences, then train a Bidirectional LSTM.
 Run on Colab with GPU runtime (Runtime > Change runtime type > GPU) for speed.
 """
 

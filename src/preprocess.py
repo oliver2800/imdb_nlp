@@ -1,12 +1,4 @@
-"""
-preprocess.py
-Loads the IMDB Dataset.csv (from Kaggle: "IMDB Dataset of 50K Movie Reviews")
-and cleans the review text for downstream modeling.
 
-Expected input: data/IMDB Dataset.csv with columns ['review', 'sentiment']
-Download from: https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
-Place the CSV in the data/ folder before running.
-"""
 
 
 

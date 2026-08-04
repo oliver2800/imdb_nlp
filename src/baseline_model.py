@@ -1,7 +1,4 @@
-"""
-Classical ML baseline: TF-IDF vectorization + Logistic Regression.
-Run this first to get a fast, interpretable benchmark before the LSTM.
-"""
+
 
 import joblib
 from sklearn.feature_extraction.text import TfidfVectorizer
