@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Dataset (large, download fresh from Kaggle) ---
+data/
+*.csv
+*.zip
+
+# --- Trained models / artifacts ---
+*.h5
+*.joblib
+*.keras
+
+# --- Training outputs ---
+training_history.png
+*.log
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Env / secrets ---
+.env
+kaggle.json
